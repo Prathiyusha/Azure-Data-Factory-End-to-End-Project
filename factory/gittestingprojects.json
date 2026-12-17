@@ -1,0 +1,16 @@
+{
+	"name": "gittestingprojects",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "a0c0430c-36df-441f-82ee-5484c63edb98",
+		"tenantId": "6312048a-cfe1-4e9a-8ba6-3a579a382c62"
+	}
+}
